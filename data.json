@@ -3,7 +3,7 @@
   "start": "2026-01-02",
   "currency": "USD",
   "portfolio": {
-    "ytd": 0.1356
+    "ytd": 0.1401
   },
   "benchmarks": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "allocation": {
-    "cash": 0.3323,
-    "semicon": 0.4325,
-    "software": 0.2353
+    "cash": 0.3309,
+    "semicon": 0.4307,
+    "software": 0.2383
   },
   "benchmark_note": "Index figures are the price returns of the funds that track each index."
 }
