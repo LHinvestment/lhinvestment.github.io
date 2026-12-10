@@ -1,28 +1,28 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "start": "2026-01-02",
   "currency": "USD",
   "portfolio": {
-    "ytd": 0.0684
+    "ytd": 0.105
   },
   "benchmarks": [
     {
       "id": "sp500",
       "name": "S&P 500",
       "short": "S&P 500",
-      "ytd": 0.0603
+      "ytd": 0.0609
     },
     {
       "id": "msci_world",
       "name": "Global market (MSCI World)",
       "short": "MSCI World",
-      "ytd": 0.0594
+      "ytd": 0.0598
     }
   ],
   "allocation": {
-    "cash": 0.3531,
-    "semicon": 0.4017,
-    "software": 0.2451
+    "cash": 0.3415,
+    "semicon": 0.4316,
+    "software": 0.2269
   },
   "benchmark_note": "Index figures are the price returns of the funds that track each index."
 }
